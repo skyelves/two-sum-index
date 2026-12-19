@@ -4,7 +4,7 @@
     "title": "Two Sum",
     "titleSlug": "two-sum"
   },
-  "lastUpdated": "2026-12-19T18:04:06.161Z",
+  "lastUpdated": "2026-12-19T21:52:15.763Z",
   "records": [
     {
       "date": "2025-01-22",
@@ -2468,10 +2468,10 @@
     },
     {
       "date": "2026-12-19",
-      "totalAccepted": 24455684,
-      "totalSubmission": 41985145,
+      "totalAccepted": 24456740,
+      "totalSubmission": 41986815,
       "acRate": 58.2,
-      "timestamp": "2026-12-19T18:04:06.156Z"
+      "timestamp": "2026-12-19T21:52:15.759Z"
     }
   ]
 }
